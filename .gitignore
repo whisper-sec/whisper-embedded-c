@@ -1,0 +1,8 @@
+# build outputs
+build/
+*.o
+*.elf
+*.uf2
+*.bin
+examples/native/whisper_native
+_deps/
